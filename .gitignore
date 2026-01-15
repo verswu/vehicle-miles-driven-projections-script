@@ -11,3 +11,13 @@ wheels/
 
 # Cache directory
 .cache/
+
+# Environment variables (contains API tokens)
+.env
+
+# Generated reports
+*.csv
+*.xlsx
+
+# Deployment package
+deployment.zip
